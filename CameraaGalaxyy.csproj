@@ -1,0 +1,404 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4CCB62D6-178D-4B7E-A62B-39FF6F8EF52C}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CameraaGalaxyy</RootNamespace>
+    <AssemblyName>CameraaGalaxyy</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44325</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="about.aspx" />
+    <Content Include="about.html" />
+    <Content Include="Admin\Admin_Reg.aspx" />
+    <Content Include="Admin\assets\app.js" />
+    <Content Include="Admin\assets\styles.css" />
+    <Content Include="Admin\Category.aspx" />
+    <Content Include="Admin\Customer.aspx" />
+    <Content Include="Admin\Index.aspx" />
+    <Content Include="Admin\index.html" />
+    <Content Include="Admin\Logout.aspx" />
+    <Content Include="Admin\Order.aspx" />
+    <Content Include="Admin\pages\categories.html" />
+    <Content Include="Admin\pages\customers.html" />
+    <Content Include="Admin\pages\login.html" />
+    <Content Include="Admin\pages\logout.html" />
+    <Content Include="Admin\pages\orders.html" />
+    <Content Include="Admin\pages\products.html" />
+    <Content Include="Admin\pages\register.html" />
+    <Content Include="Admin\pages\settings.html" />
+    <Content Include="Admin\Login.aspx" />
+    <Content Include="Admin\Product.aspx" />
+    <Content Include="App_Data\CameraGalaxy.mdf" />
+    <Content Include="App_Data\CameraGalaxy_log.ldf">
+      <DependentUpon>CameraGalaxy.mdf</DependentUpon>
+    </Content>
+    <Content Include="assets\app.js" />
+    <Content Include="assets\styles.css" />
+    <Content Include="Cart.aspx" />
+    <Content Include="cart.html" />
+    <Content Include="Categories.aspx" />
+    <Content Include="categories.html" />
+    <Content Include="contact.aspx" />
+    <Content Include="contact.html" />
+    <Content Include="css\cart.css" />
+    <Content Include="css\categories.css" />
+    <Content Include="css\style.css" />
+    <Content Include="Home.aspx" />
+    <Content Include="images\ac4.jpg" />
+    <Content Include="images\ac5.jpg" />
+    <Content Include="images\Accessories.jpg" />
+    <Content Include="images\au1.jpg" />
+    <Content Include="images\c2.jpg" />
+    <Content Include="images\c3.jpg" />
+    <Content Include="images\c4.jpg" />
+    <Content Include="images\cameras.jpg" />
+    <Content Include="images\Canon EOS R5 index.jpg" />
+    <Content Include="images\Canon RF 24-70mm  index.jpg" />
+    <Content Include="images\John Smith.jpg" />
+    <Content Include="images\l2.jpg" />
+    <Content Include="images\l3.jpg" />
+    <Content Include="images\l5.jpg" />
+    <Content Include="images\l6.jpeg" />
+    <Content Include="images\lenses.jpg" />
+    <Content Include="images\li1.jpg" />
+    <Content Include="images\li3.jpg" />
+    <Content Include="images\li4.jpg" />
+    <Content Include="images\li5.jpg" />
+    <Content Include="images\Lighting.jpg" />
+    <Content Include="images\Mike Chen.jpg" />
+    <Content Include="images\Nikon Z9 index.jpeg" />
+    <Content Include="images\s1.jpeg" />
+    <Content Include="images\s3.jpg" />
+    <Content Include="images\Sony A7 IV index2.jpeg" />
+    <Content Include="images\storage.png" />
+    <Content Include="index.html" />
+    <Content Include="js\cart.js" />
+    <Content Include="js\categories.js" />
+    <Content Include="js\images\ac4.jpg" />
+    <Content Include="js\images\ac5.jpg" />
+    <Content Include="js\images\Accessories.jpg" />
+    <Content Include="js\images\au1.jpg" />
+    <Content Include="js\images\c2.jpg" />
+    <Content Include="js\images\c3.jpg" />
+    <Content Include="js\images\c4.jpg" />
+    <Content Include="js\images\cameras.jpg" />
+    <Content Include="js\images\Canon EOS R5 index.jpg" />
+    <Content Include="js\images\Canon RF 24-70mm  index.jpg" />
+    <Content Include="js\images\John Smith.jpg" />
+    <Content Include="js\images\l2.jpg" />
+    <Content Include="js\images\l3.jpg" />
+    <Content Include="js\images\l5.jpg" />
+    <Content Include="js\images\l6.jpeg" />
+    <Content Include="js\images\lenses.jpg" />
+    <Content Include="js\images\li1.jpg" />
+    <Content Include="js\images\li3.jpg" />
+    <Content Include="js\images\li4.jpg" />
+    <Content Include="js\images\li5.jpg" />
+    <Content Include="js\images\Lighting.jpg" />
+    <Content Include="js\images\Mike Chen.jpg" />
+    <Content Include="js\images\Nikon Z9 index.jpeg" />
+    <Content Include="js\images\s1.jpeg" />
+    <Content Include="js\images\s3.jpg" />
+    <Content Include="js\images\Sony A7 IV index2.jpeg" />
+    <Content Include="js\images\storage.png" />
+    <Content Include="js\main.js" />
+    <Content Include="Login.aspx" />
+    <Content Include="login.html" />
+    <Content Include="pages\categories.html" />
+    <Content Include="pages\customers.html" />
+    <Content Include="pages\login.html" />
+    <Content Include="pages\logout.html" />
+    <Content Include="pages\orders.html" />
+    <Content Include="pages\products.html" />
+    <Content Include="pages\register.html" />
+    <Content Include="pages\settings.html" />
+    <Content Include="Registor.aspx" />
+    <Content Include="services.aspx" />
+    <Content Include="services.html" />
+    <Content Include="ViewDetails.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="about.aspx.cs">
+      <DependentUpon>about.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="about.aspx.designer.cs">
+      <DependentUpon>about.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Admin_Reg.aspx.cs">
+      <DependentUpon>Admin_Reg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Admin_Reg.aspx.designer.cs">
+      <DependentUpon>Admin_Reg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Category.aspx.cs">
+      <DependentUpon>Category.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Category.aspx.designer.cs">
+      <DependentUpon>Category.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Customer.aspx.cs">
+      <DependentUpon>Customer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Customer.aspx.designer.cs">
+      <DependentUpon>Customer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Index.aspx.cs">
+      <DependentUpon>Index.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Index.aspx.designer.cs">
+      <DependentUpon>Index.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Index.Master.cs">
+      <DependentUpon>Index.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Index.Master.designer.cs">
+      <DependentUpon>Index.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Logout.aspx.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Logout.aspx.designer.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Order.aspx.cs">
+      <DependentUpon>Order.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Order.aspx.designer.cs">
+      <DependentUpon>Order.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Product.aspx.cs">
+      <DependentUpon>Product.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\Product.aspx.designer.cs">
+      <DependentUpon>Product.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Cart.aspx.cs">
+      <DependentUpon>Cart.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cart.aspx.designer.cs">
+      <DependentUpon>Cart.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Categories.aspx.cs">
+      <DependentUpon>Categories.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Categories.aspx.designer.cs">
+      <DependentUpon>Categories.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="contact.aspx.cs">
+      <DependentUpon>contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="contact.aspx.designer.cs">
+      <DependentUpon>contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Registor.aspx.cs">
+      <DependentUpon>Registor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Registor.aspx.designer.cs">
+      <DependentUpon>Registor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="services.aspx.cs">
+      <DependentUpon>services.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="services.aspx.designer.cs">
+      <DependentUpon>services.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Site1.Master.cs">
+      <DependentUpon>Site1.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site1.Master.designer.cs">
+      <DependentUpon>Site1.Master</DependentUpon>
+    </Compile>
+    <Compile Include="ViewDetails.aspx.cs">
+      <DependentUpon>ViewDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewDetails.aspx.designer.cs">
+      <DependentUpon>ViewDetails.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="images\ac1.webp.jpg" />
+    <Content Include="images\ac2.webp.jpg" />
+    <Content Include="images\ac3.webp.jpg" />
+    <Content Include="images\ac6.webp.jpg" />
+    <Content Include="images\au2.webp.jpg" />
+    <Content Include="images\au3.webp" />
+    <Content Include="images\audio.webp" />
+    <Content Include="images\c1.webp" />
+    <Content Include="images\c5.webp" />
+    <Content Include="images\c6.webp" />
+    <Content Include="images\l1.jpg" />
+    <Content Include="images\l4.jpg" />
+    <Content Include="images\li2.jpg" />
+    <Content Include="images\Manfrotto Carbon Fiber Tripod.jpg" />
+    <Content Include="images\s2.jpg" />
+    <Content Include="images\Sarah Johnson.jpg" />
+    <Content Include="images\Sony FE 85mm.jpg" />
+    <Content Include="js\images\ac1.webp.jpg" />
+    <Content Include="js\images\ac2.webp.jpg" />
+    <Content Include="js\images\ac3.webp.jpg" />
+    <Content Include="js\images\ac6.webp.jpg" />
+    <Content Include="js\images\au2.webp.jpg" />
+    <Content Include="js\images\au3.webp.jpg" />
+    <Content Include="js\images\audio.webp.jpg" />
+    <Content Include="js\images\c1.webp.jpg" />
+    <Content Include="js\images\c5.webp.jpg" />
+    <Content Include="js\images\c6.webp.jpg" />
+    <Content Include="js\images\l1.webp.jpg" />
+    <Content Include="js\images\l4.webp.jpg" />
+    <Content Include="js\images\li2.webp.jpg" />
+    <Content Include="js\images\Manfrotto Carbon Fiber Tripod.webp.jpg" />
+    <Content Include="js\images\s2.webp.jpg" />
+    <Content Include="js\images\Sarah Johnson.avif.jpg" />
+    <Content Include="js\images\Sony FE 85mm.avif.jpg" />
+    <Content Include="Admin\Index.Master" />
+    <None Include="packages.config" />
+    <Content Include="Site1.Master" />
+    <Content Include="README.md" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Admin\images\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>57511</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44325/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

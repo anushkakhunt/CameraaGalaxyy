@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manage Products · Camera Shop</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><span class="logo"></span> Camera Shop Admin</div>
+      <div class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M21 21l-4.35-4.35" stroke="#9ca3af" stroke-width="2" stroke-linecap="round"/><circle cx="11" cy="11" r="7" stroke="#9ca3af" stroke-width="2"/></svg>
+        <input placeholder="Search..." />
+      </div>
+      <nav class="nav">
+        <a href="../index.html">Dashboard</a>
+        <a class="active" href="products.html">Manage Products</a>
+        <a href="categories.html">Manage Categories</a>
+        <a href="orders.html">Manage Orders</a>
+        <a href="customers.html">Manage Customers</a>
+        <a href="settings.html">Admin Settings</a>
+        <a href="logout.html">Logout</a>
+      </nav>
+    </aside>
+
+    <div>
+      <header class="header">
+        <div>
+          <div class="page-title">Manage Products</div>
+          <div class="breadcrumbs">Admin / Products</div>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="#">Add Product</a>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="section">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>SKU</th>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>CAM-SONY-A7IV</td>
+                <td>Sony A7 IV Mirrorless</td>
+                <td>Cameras</td>
+                <td>$2,499.00</td>
+                <td>34</td>
+                <td class="text-right">
+                  <div class="btn-row">
+                    <a class="btn" href="#">Edit</a>
+                    <button class="btn danger">Delete</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>LENS-CANON-50F1_8</td>
+                <td>Canon EF 50mm f/1.8</td>
+                <td>Lenses</td>
+                <td>$125.00</td>
+                <td>120</td>
+                <td class="text-right">
+                  <div class="btn-row">
+                    <a class="btn" href="#">Edit</a>
+                    <button class="btn danger">Delete</button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="section">
+          <h2>Add / Edit Product</h2>
+          <form class="form">
+            <div class="field"><label>Product Name</label><input class="input" placeholder="e.g. Nikon Z6 II" /></div>
+            <div class="row">
+              <div class="field grow"><label>SKU</label><input class="input" placeholder="e.g. CAM-NIKON-Z6II" /></div>
+              <div class="field grow"><label>Category</label>
+                <select>
+                  <option>Cameras</option>
+                  <option>Lenses</option>
+                  <option>Accessories</option>
+                </select>
+              </div>
+            </div>
+            <div class="row">
+              <div class="field grow"><label>Price</label><input class="input" type="number" placeholder="0.00" /></div>
+              <div class="field grow"><label>Stock</label><input class="input" type="number" placeholder="0" /></div>
+            </div>
+            <div class="field"><label>Description</label><textarea rows="4" placeholder="Short description..." ></textarea></div>
+            <div class="text-right mt-16"><button class="btn primary" type="button">Save Product</button></div>
+          </form>
+        </section>
+      </main>
+      <footer class="footer">© 2025 Camera Shop Admin. All rights reserved.</footer>
+    </div>
+  </div>
+</body>
+</html>

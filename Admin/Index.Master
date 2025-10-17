@@ -1,0 +1,130 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Index.Master.cs" Inherits="CameraaGalaxyy.Admin.Login" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+
+
+                <!doctype html>
+                <html lang="en">
+                <head>
+                    <meta charset="utf-8" />
+                    <meta name="viewport" content="width=device-width, initial-scale=1" />
+                    <title>Admin Dashboard · Camera Shop</title>
+                    <link rel="stylesheet" href="assets/styles.css" />
+                </head>
+                <body>
+                    <div class="app">
+                        <aside class="sidebar">
+                            <div class="brand"><span class="logo"></span>Camera Shop Admin</div>
+                            <div class="search">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                    <path d="M21 21l-4.35-4.35" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" />
+                                    <circle cx="11" cy="11" r="7" stroke="#9ca3af" stroke-width="2" />
+                                </svg>
+                                <input placeholder="Search..." />
+                            </div>
+                            <nav class="nav">
+                                <a class="active" href="index.html">Dashboard</a>
+                                <a href="pages/products.html">Manage Products</a>
+                                <a href="pages/categories.html">Manage Categories</a>
+                                <a href="pages/orders.html">Manage Orders</a>
+                                <a href="pages/customers.html">Manage Customers</a>
+                                <a href="pages/settings.html">Admin Settings</a>
+                                <a href="pages/logout.html">Logout</a>
+                            </nav>
+                        </aside>
+
+                        <div>
+                            <header class="header">
+                                <div>
+                                    <div class="page-title" data-welcome>Dashboard</div>
+                                    <div class="breadcrumbs">Admin / Dashboard</div>
+                                </div>
+                                <div class="actions">
+                                    <a class="btn" href="pages/login.html">Login</a>
+                                    <a class="btn primary" href="pages/register.html">Register</a>
+                                </div>
+                            </header>
+            </asp:ContentPlaceHolder>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+                <main class="main">
+                    <section class="cards">
+                        <div class="card">
+                            <h3>Total Sales</h3>
+                            <div class="value">$42,380</div>
+                        </div>
+                        <div class="card">
+                            <h3>Orders</h3>
+                            <div class="value">1,248</div>
+                        </div>
+                        <div class="card">
+                            <h3>Customers</h3>
+                            <div class="value">5,102</div>
+                        </div>
+                        <div class="card">
+                            <h3>Products</h3>
+                            <div class="value">324</div>
+                        </div>
+                    </section>
+
+                    <section class="section">
+                        <h2>Recent Orders</h2>
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                    <th>Total</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#10234</td>
+                                    <td>Aditi Sharma</td>
+                                    <td>11 Sep 2025</td>
+                                    <td><span class="badge success">Paid</span></td>
+                                    <td>$899.00</td>
+                                </tr>
+                                <tr>
+                                    <td>#10233</td>
+                                    <td>John Miller</td>
+                                    <td>11 Sep 2025</td>
+                                    <td><span class="badge info">Processing</span></td>
+                                    <td>$299.00</td>
+                                </tr>
+                                <tr>
+                                    <td>#10232</td>
+                                    <td>Liu Wei</td>
+                                    <td>10 Sep 2025</td>
+                                    <td><span class="badge warning">Pending</span></td>
+                                    <td>$1,299.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </section>
+                </main>
+            </asp:ContentPlaceHolder>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder3" runat="server">
+                <footer class="footer">© 2025 Camera Shop Admin. All rights reserved.</footer>
+        </div>
+        </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
+</asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>

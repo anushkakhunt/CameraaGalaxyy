@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manage Orders · Camera Shop</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><span class="logo"></span> Camera Shop Admin</div>
+      <div class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M21 21l-4.35-4.35" stroke="#9ca3af" stroke-width="2" stroke-linecap="round"/><circle cx="11" cy="11" r="7" stroke="#9ca3af" stroke-width="2"/></svg>
+        <input placeholder="Search..." />
+      </div>
+      <nav class="nav">
+        <a href="../index.html">Dashboard</a>
+        <a href="products.html">Manage Products</a>
+        <a href="categories.html">Manage Categories</a>
+        <a class="active" href="orders.html">Manage Orders</a>
+        <a href="customers.html">Manage Customers</a>
+        <a href="settings.html">Admin Settings</a>
+        <a href="logout.html">Logout</a>
+      </nav>
+    </aside>
+
+    <div>
+      <header class="header">
+        <div>
+          <div class="page-title">Manage Orders</div>
+          <div class="breadcrumbs">Admin / Orders</div>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="section">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Total</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#10234</td>
+                <td>Aditi Sharma</td>
+                <td>11 Sep 2025</td>
+                <td><select><option>Paid</option><option>Processing</option><option>Pending</option></select></td>
+                <td>$899.00</td>
+                <td class="text-right"><div class="btn-row"><a class="btn" href="#">View</a><button class="btn primary">Update</button></div></td>
+              </tr>
+              <tr>
+                <td>#10233</td>
+                <td>John Miller</td>
+                <td>11 Sep 2025</td>
+                <td><select><option>Processing</option><option>Paid</option><option>Pending</option></select></td>
+                <td>$299.00</td>
+                <td class="text-right"><div class="btn-row"><a class="btn" href="#">View</a><button class="btn primary">Update</button></div></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+      <footer class="footer">© 2025 Camera Shop Admin. All rights reserved.</footer>
+    </div>
+  </div>
+</body>
+</html>

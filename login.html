@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Camera Galaxy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <i class="fas fa-camera"></i> Camera Galaxy
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+                <li><a href="login.html"><i class="fas fa-user"></i> Login</a></li>
+                
+
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section style="margin: 3rem 0;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; max-width: 1000px; margin: 0 auto; align-items: center;">
+                <!-- Login Form -->
+                 <center>
+                <div class="form-container">
+                    <h2 style="margin-bottom: 1.5rem; color: #333; text-align: center;">Login to Your Account</h2>
+                    <form id="login-form">   
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password *</label>
+                            <input type="password" id="password" name="password" required>
+                        </div>
+                        <div class="form-group" style="display: flex; justify-content: space-between; align-items: center;">
+                            <label style="margin-bottom: 0;">
+                                <input type="checkbox" id="remember" name="remember"> Remember me
+                            </label>
+                            <a href="#" style="color: #667eea; text-decoration: none;">Forgot Password?</a>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%; margin-bottom: 1rem;">Login</button>
+                        <p style="text-align: center; color: #666;">
+                            Don't have an account? <a href="#" onclick="showRegisterForm()" style="color: #667eea; text-decoration: none;">Sign up here</a>
+                        </p>
+                    </form>
+                    </center>
+                </div>
+               
+
+                <!-- Demo Accounts -->
+                <!-- <div style="background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                    <h3 style="margin-bottom: 1.5rem; color: #333; text-align: center;">Demo Accounts</h3>
+                    <p style="margin-bottom: 1.5rem; color: #666; text-align: center;">Try our demo accounts to explore different user roles:</p>
+                    
+                    <div style="margin-bottom: 1.5rem;">
+                        <h4 style="color: #667eea; margin-bottom: 0.5rem;"><i class="fas fa-user-shield"></i> Admin Account</h4>
+                        <p style="font-size: 0.9rem; color: #666; margin-bottom: 0.5rem;">Full access to admin dashboard and management features</p>
+                        <button class="btn btn-secondary" onclick="demoLogin('admin')" style="width: 100%; font-size: 0.9rem;">Login as Admin</button>
+                    </div>
+                    
+                    <div style="margin-bottom: 1.5rem;">
+                        <h4 style="color: #667eea; margin-bottom: 0.5rem;"><i class="fas fa-user"></i> User Account</h4>
+                        <p style="font-size: 0.9rem; color: #666; margin-bottom: 0.5rem;">Access to user dashboard and shopping features</p>
+                        <button class="btn btn-secondary" onclick="demoLogin('user')" style="width: 100%; font-size: 0.9rem;">Login as User</button>
+                    </div>
+                    
+                    <div style="background: #f8f9fa; padding: 1rem; border-radius: 5px; border-left: 4px solid #667eea;">
+                        <p style="font-size: 0.9rem; color: #666; margin: 0;">
+                            <strong>Note:</strong> These are demo accounts for testing purposes. In a real application, you would need to create your own account.
+                        </p>
+                    </div> 
+                </div> -->
+            </div>
+        </section>
+
+        <!-- Registration Form (Hidden by default) -->
+        <section id="register-section" style="display: none; margin: 3rem 0;">
+            <div class="form-container" style="max-width: 600px;">
+                <h2 style="margin-bottom: 1.5rem; color: #333; text-align: center;">Create New Account</h2>
+                <form id="register-form">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="form-group">
+                            <label for="first-name">First Name *</label>
+                            <input type="text" id="first-name" name="first-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="last-name">Last Name *</label>
+                            <input type="text" id="last-name" name="last-name" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-email">Email Address *</label>
+                        <input type="email" id="reg-email" name="reg-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-password">Password *</label>
+                        <input type="password" id="reg-password" name="reg-password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password *</label>
+                        <input type="password" id="confirm-password" name="confirm-password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="user-type">Account Type *</label>
+                        <select id="user-type" name="user-type" required>
+                            <option value="">Select account type</option>
+                            <option value="user">Regular User</option>
+                            <option value="admin">Admin (Requires approval)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label style="margin-bottom: 0;">
+                            <input type="checkbox" id="terms" name="terms" required> I agree to the <a href="#" style="color: #667eea;">Terms of Service</a> and <a href="#" style="color: #667eea;">Privacy Policy</a>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%; margin-bottom: 1rem;">Create Account</button>
+                    <p style="text-align: center; color: #666;">
+                        Already have an account? <a href="#" onclick="showLoginForm()" style="color: #667eea; text-decoration: none;">Login here</a>
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Camera Galaxy. All rights reserved. | Premium Camera Store</p>
+    </footer>
+
+    <script>
+        // Demo user data
+        const demoUsers = {
+            admin: {
+                id: 1,
+                email: 'admin@cameragalaxy.com',
+                password: 'admin123',
+                firstName: 'Admin',
+                lastName: 'User',
+                role: 'admin',
+                phone: '+1 (555) 123-4567'
+            },
+            user: {
+                id: 2,
+                email: 'user@gmail.com',
+                password: 'user123',
+                firstName: 'John',
+                lastName: 'Doe',
+                role: 'user',
+                phone: '+1 (555) 987-6543'
+            }
+        };
+
+        function demoLogin(role) {
+            const user = demoUsers[role];
+            document.getElementById('email').value = user.email;
+            document.getElementById('password').value = user.password;
+            
+            // Simulate login
+            setTimeout(() => {
+                loginUser(user);
+            }, 500);
+        }
+
+        function loginUser(user) {
+            // Store user data in localStorage
+            localStorage.setItem('currentUser', JSON.stringify(user));
+            
+            // Redirect based on role
+            if (user.role === 'admin') {
+                window.location.href = 'admin-dashboard.html';
+            } else {
+                window.location.href = 'index.html';
+            }
+        }
+
+        function showRegisterForm() {
+            document.getElementById('register-section').style.display = 'block';
+            document.querySelector('.form-container').style.display = 'none';
+            document.getElementById('register-section').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function showLoginForm() {
+            document.getElementById('register-section').style.display = 'none';
+            document.querySelector('.form-container').style.display = 'block';
+        }
+
+        // Login form handling
+        document.getElementById('login-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            
+            // Check demo accounts first
+            for (const [role, user] of Object.entries(demoUsers)) {
+                if (user.email === email && user.password === password) {
+                    loginUser(user);
+                    return;
+                }
+            }
+            
+            // Check if user exists in localStorage (for registered users)
+            const users = JSON.parse(localStorage.getItem('users')) || [];
+            const user = users.find(u => u.email === email && u.password === password);
+            
+            if (user) {
+                loginUser(user);
+            } else {
+                alert('Invalid email or password. Please try again or use a demo account.');
+            }
+        });
+
+        // Registration form handling
+        document.getElementById('register-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Validate passwords match
+            if (data['reg-password'] !== data['confirm-password']) {
+                alert('Passwords do not match!');
+                return;
+            }
+            
+            // Check if user already exists
+            const users = JSON.parse(localStorage.getItem('users')) || [];
+            const existingUser = users.find(u => u.email === data['reg-email']);
+            
+            if (existingUser) {
+                alert('An account with this email already exists!');
+                return;
+            }
+            
+            // Create new user
+            const newUser = {
+                id: Date.now(),
+                email: data['reg-email'],
+                password: data['reg-password'],
+                firstName: data['first-name'],
+                lastName: data['last-name'],
+                phone: data['phone'],
+                role: data['user-type'] === 'admin' ? 'user' : data['user-type'], // Admin role requires approval
+                createdAt: new Date().toISOString()
+            };
+            
+            users.push(newUser);
+            localStorage.setItem('users', JSON.stringify(users));
+            
+            alert('Account created successfully! You can now login.');
+            showLoginForm();
+            this.reset();
+        });
+
+        // Update cart count in navigation
+        function updateCartCount() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            const cartLink = document.querySelector('a[href="cart.html"]');
+            if (cartLink && totalItems > 0) {
+                cartLink.innerHTML = `<i class="fas fa-shopping-cart"></i> Cart (${totalItems})`;
+            } else if (cartLink) {
+                cartLink.innerHTML = `<i class="fas fa-shopping-cart"></i> Cart`;
+            }
+        }
+
+        // Initialize cart count on page load
+        updateCartCount();
+
+
+        function logoutUser() {
+    // Remove current user
+    localStorage.removeItem('currentUser');
+
+    // Optionally clear cart if you want
+    // localStorage.removeItem('cart');
+
+    // Redirect to login page
+    window.location.href = "login.html";
+}
+
+
+    </script>
+</body>
+</html>
